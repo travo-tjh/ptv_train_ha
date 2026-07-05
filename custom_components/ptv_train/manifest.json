@@ -1,0 +1,12 @@
+{
+  "domain": "ptv_train",
+  "name": "PTV Train Departures",
+  "codeowners": ["@yourgithubusername"],
+  "config_flow": true,
+  "documentation": "https://github.com/yourgithubusername/ha-ptv-train",
+  "issue_tracker": "https://github.com/yourgithubusername/ha-ptv-train/issues",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

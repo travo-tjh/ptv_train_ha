@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to PTV",
+        "description": "Enter your PTV Timetable API credentials (request these free from PTV at APIKeyRequest@ptv.vic.gov.au), and pick the person or device_tracker entity whose location should be followed. The nearest train station is re-resolved automatically every time that entity's location changes.",
+        "data": {
+          "devid": "Developer ID",
+          "api_key": "API Key",
+          "tracked_entity_id": "Entity to follow (person or device_tracker)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "PTV rejected the developer ID / API key pair.",
+      "cannot_connect": "Could not reach the PTV API.",
+      "entity_not_found": "That entity could not be found.",
+      "entity_no_location": "That entity doesn't currently report a latitude/longitude."
+    },
+    "abort": {
+      "already_configured": "This entity is already being tracked."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "PTV Train Departures options",
+        "data": {
+          "max_results": "Number of upcoming departures to fetch",
+          "scan_interval": "Polling interval (seconds)",
+          "max_distance": "Maximum search radius for the nearest station (metres)"
+        }
+      }
+    }
+  }
+}
